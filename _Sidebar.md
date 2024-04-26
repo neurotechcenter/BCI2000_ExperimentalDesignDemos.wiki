@@ -1,6 +1,6 @@
 * [Starting page](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/wiki)
 * [BCI2000 Native Stimulus Presentation](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/wiki/BCI2000-Native-Stimulus-Presentation)
-* [C# Telnet with BCI2000RemoteNET](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/wiki/C#-Telnet-with-BCI2000RemoteNET)
+* [C# Telnet with BCI2000RemoteNET](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/wiki/C%23-Telnet-with-BCI2000RemoteNET)
 * [MATLAB with BCI2000Remote](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/wiki/MATLAB-with-BCI2000Remote)
 * [NBS Presentation with BCI2000Remote](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/wiki/NBS-Presentation-with-BCI2000Remote)
 * [Python with BCI2000Remote](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/wiki/Python-with-BCI2000Remote)
