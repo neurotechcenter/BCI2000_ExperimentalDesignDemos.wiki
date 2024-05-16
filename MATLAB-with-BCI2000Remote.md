@@ -19,5 +19,5 @@ Note that Psychtoolbox on MacOS is very limited. It is currently not working wit
 * Inspect states and events
 * Wait for BCI2000 to start running
 * Psychtoolbox application
-- Set events according to the behavior of the task
-- Set 'Running' state to 0 when task finishes
+  * Set events according to the behavior of the task
+  * Set 'Running' state to 0 when task finishes
