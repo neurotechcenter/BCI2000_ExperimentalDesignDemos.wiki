@@ -1,8 +1,6 @@
-Python with BCI2000Remote
+This script demonstrates how to start up an instance of BCI2000 from a Python script. It uses [BCI2000Remote](https://www.bci2000.org/mediawiki/index.php/User_Tutorial:BCI2000Remote) to connect to BCI2000 and [PsychoPy](https://www.psychopy.org/) as the stimulus presentation software. It is critical to use events (not states!) when using BCI2000Remote to reflect the activity of a task.
 
 Note that the current version of numpy breaks psychopy. Use the command pip install "numpy<1.24" to downgrade numpy
-
-This script demonstrates how to start up an instance of BCI2000 from a Python script. It uses [BCI2000Remote](https://www.bci2000.org/mediawiki/index.php/User_Tutorial:BCI2000Remote) to connect to BCI2000 and [PsychoPy](https://www.psychopy.org/) as the stimulus presentation software. It is critical to use events (not states!) when using BCI2000Remote to reflect the activity of a task.
 
 Note that PsychoPy on MacOS is very limited. It is currently not working with the newer Apple Silicon architecture
 
