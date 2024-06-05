@@ -21,3 +21,6 @@ Note that Psychtoolbox on MacOS is very limited. It is currently not working wit
 * Psychtoolbox application
   * Set events according to the behavior of the task
   * Set 'Running' state to 0 when task finishes
+
+# Running
+![MATLAB_BCI2000](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/assets/67480906/b9b0da4f-68b5-428f-a818-2cc2b60f2845)
