@@ -21,3 +21,6 @@ Note that the current version of numpy breaks psychopy. Use the command pip inst
 * PsychoPy application
   * Set events according to the behavior of the task
   * Set 'Running' state to 0 when task finishes
+
+# Running
+![Python_BCI2000](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/assets/67480906/6c10e902-2b1a-497c-9723-48e4223b3828)
