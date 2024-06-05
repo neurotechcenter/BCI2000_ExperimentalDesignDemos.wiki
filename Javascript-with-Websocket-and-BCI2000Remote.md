@@ -11,3 +11,5 @@ This script demonstrates how to start up an instance of BCI2000 from a JavaScrip
 * 
 
 # Running
+![Websocket_BCI2000](https://github.com/neurotechcenter/BCI2000_ExperimentalDesignDemos/assets/67480906/cec851fa-ee86-48c6-b1fe-35c811f471f6)
+
